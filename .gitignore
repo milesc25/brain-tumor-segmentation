@@ -1,0 +1,6 @@
+kaggle_3m/
+__pycache__/
+*.pyc
+venv/
+.DS_Store
+*.pth
